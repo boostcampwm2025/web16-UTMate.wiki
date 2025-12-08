@@ -1,0 +1,36 @@
+## 🏠 [Home](Home)
+
+## 📋 Ground Rules
+
+- [팀 정보](GroundRules-Team-Info)
+- [핵심 규칙](GroundRules-Core-Rules)
+
+## 🎯 Planning
+
+- [Week 1 Sprint](Planning-Sprint-Week1)
+
+## 🏗️ Architecture
+
+## 💻 Tech Stack
+
+## 📚 Learning
+
+## 📋 Feature Details (Structure & Design)
+
+## ⭐️ Devops
+
+## 🎨 Design
+
+## 🔄 Process
+
+- [최근회의록](Process-Meeting-2025-12-08-Team-Operation-Planning)
+  - [Process-Meeting-2025-12-08-Team-Operation-Planning](Process-Meeting-2025-12-08-Team-Operation-Planning)
+- [Retrospectives](Process-Retrospectives)
+
+## 📝 Templates
+
+- [ADR Template](Architecture-ADR-Template)
+- [Learning Template](Learning-Template)
+- [Retrospective Template](Process-Retrospective-Template)
+
+## 📖 [Wiki Guide](Wiki-Guide)
