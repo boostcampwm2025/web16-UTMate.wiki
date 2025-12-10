@@ -74,9 +74,11 @@
 
 ## 🔄 Process
 
-- [최근회의록](Process-Meeting-2025-12-09)
+- [최근회의록](Process-Meeting-2025-12-10-IDEA-DEVELOP)
   - [Process-Meeting-2025-12-08-Team-Operation-Planning](Process-Meeting-2025-12-08-Team-Operation-Planning)
   - [Process-Meeting-2025-12-09](Process-Meeting-2025-12-09)
+  - [Process-Meeting-2025-12-10-IDEA](Process-Meeting-2025-12-10-IDEA)
+  - [Process-Meeting-2025-12-10-IDEA-DEVELOP](Process-Meeting-2025-12-10-IDEA-DEVELOP)
 - [Retrospectives](Process-Retrospectives)
 
 ## 📝 Templates
