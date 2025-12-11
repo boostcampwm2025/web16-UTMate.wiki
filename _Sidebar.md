@@ -11,6 +11,8 @@
 
 ## 🏗️ Architecture
 
+- [ADR-001-Target-Integration](Architecture-ADR-001-Target-Integration)
+
 ## 💻 Tech Stack
 
 ## 📚 Learning
