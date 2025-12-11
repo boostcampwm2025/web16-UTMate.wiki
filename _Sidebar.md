@@ -13,6 +13,7 @@
 ## 🏗️ Architecture
 
 - [ADR-001-Target-Integration](Architecture-ADR-001-Target-Integration)
+- [ADR-002-SessionReplay](Architecture-ADR-002-SessionReplay)
 
 ## 💻 Tech Stack
 
