@@ -29,7 +29,10 @@
 
 ## 🔄 Process
 
+- [Week 2 Sprint](Week2)
+
 ### 회의록
+
 - [최근회의록](Process-Meeting-2025-12-15-Tech-Stack-Decision)
   - [Process-Meeting-2025-12-08-Team-Operation-Planning](Process-Meeting-2025-12-08-Team-Operation-Planning)
   - [Process-Meeting-2025-12-09](Process-Meeting-2025-12-09)
@@ -40,10 +43,12 @@
   - [Process-Meeting-2025-12-15-Tech-Stack-Decision](Process-Meeting-2025-12-15-Tech-Stack-Decision)
 
 ### 회고록
+
 - [Week 1 회고](Process-Retrospectives-Week1)
 - [전체 회고 목록](Process-Retrospectives)
 
 ### 기타
+
 - [시니어 피드백 사전 자료 정리](시니어-피드백-사전-자료-정리)
 
 ## 📝 Templates
