@@ -64,6 +64,8 @@
 ## 🏗️ Architecture
 
 - [ADR-001-Target-Integration](Architecture-ADR-001-Target-Integration)
+- [ADR-002-SessionReplay](Architecture-ADR-002-SessionReplay)
+- [ADR-003-MVP-System-Design](Architecture-ADR-003-MVP-System-Design)
 
 ## 💻 Tech Stack
 
@@ -80,7 +82,8 @@
 ## 🔄 Process
 
 ### 회의록
-- [최근회의록](Process-Meeting-2025-12-15-Tech-Stack-Decision)
+
+- [최근회의록](Process-Meeting-2025-12-15-MVP-Planning)
   - [Process-Meeting-2025-12-08-Team-Operation-Planning](Process-Meeting-2025-12-08-Team-Operation-Planning)
   - [Process-Meeting-2025-12-09](Process-Meeting-2025-12-09)
   - [Process-Meeting-2025-12-10-IDEA](Process-Meeting-2025-12-10-IDEA)
@@ -88,12 +91,15 @@
   - [Process-Meeting-2025-12-11-Planning-Sprint](Process-Meeting-2025-12-11-Planning-Sprint)
   - [Process-Meeting-2025-12-11-Planning-Review](Process-Meeting-2025-12-11-Planning-Review)
   - [Process-Meeting-2025-12-15-Tech-Stack-Decision](Process-Meeting-2025-12-15-Tech-Stack-Decision)
+  - [Process-Meeting-2025-12-15-MVP-Planning](Process-Meeting-2025-12-15-MVP-Planning)
 
 ### 회고록
+
 - [Week 1 회고](Process-Retrospectives-Week1)
 - [전체 회고 목록](Process-Retrospectives)
 
 ### 기타
+
 - [시니어 피드백 사전 자료 정리](시니어-피드백-사전-자료-정리)
 
 ## 📝 Templates
