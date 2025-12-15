@@ -30,6 +30,8 @@
 
 ## 🔄 Process
 
+- [Week 2 Sprint](Week2)
+
 ### 회의록
 
 - [최근회의록](Process-Meeting-2025-12-15-MVP-Planning)
