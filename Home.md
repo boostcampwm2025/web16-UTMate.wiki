@@ -1,6 +1,9 @@
-# 🧭 WEB16 팀 위키
+# 🧭 노잼쿠키 팀 위키
 
 > Boostcamp Web·Mobile 10기 | Group Project
+>
+> **팀명**: 노잼(JAM)쿠키
+> **서비스명**: UTMate (User Test Mate)
 >
 > **팀 구성:**
 >
