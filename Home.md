@@ -63,6 +63,7 @@
 
 - [📄 프로젝트 기획서](프로젝트-기획서)
 - [Week 1 Sprint](Planning-Sprint-Week1)
+- [Week 2 Sprint](Week2)
 
 ## 🏗️ Architecture
 
