@@ -33,8 +33,8 @@
 
 ### 회의록
 
-- [최근회의록](Process-Meeting-2025-12-15-MVP-Planning)
-  - [Process-Meeting-2025-12-08-Team-Operation-Planning](Process-Meeting-2025-12-08-Team-Operation-Planning)
+- [최근회의록](Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning)
+  - [Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning](Process-Meeting-2025-12-08-Team-Operation-Planning)
   - [Process-Meeting-2025-12-09](Process-Meeting-2025-12-09)
   - [Process-Meeting-2025-12-10-IDEA](Process-Meeting-2025-12-10-IDEA)
   - [Process-Meeting-2025-12-10-IDEA-DEVELOP](Process-Meeting-2025-12-10-IDEA-DEVELOP)
@@ -42,6 +42,8 @@
   - [Process-Meeting-2025-12-11-Planning-Review](Process-Meeting-2025-12-11-Planning-Review)
   - [Process-Meeting-2025-12-15-Tech-Stack-Decision](Process-Meeting-2025-12-15-Tech-Stack-Decision)
   - [Process-Meeting-2025-12-15-MVP-Planning](Process-Meeting-2025-12-15-MVP-Planning)
+  - [Process-Meeting-2025-12-16-DB-Design-and-Task-Distribution](Process-Meeting-2025-12-16-DB-Design-and-Task-Distribution)
+  - [Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning](Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning)
 
 ### 회고록
 
