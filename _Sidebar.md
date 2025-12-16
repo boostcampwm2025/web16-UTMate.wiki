@@ -16,6 +16,7 @@
 - [ADR-001-Target-Integration](Architecture-ADR-001-Target-Integration)
 - [ADR-002-SessionReplay](Architecture-ADR-002-SessionReplay)
 - [ADR-003-MVP-System-Design](Architecture-ADR-003-MVP-System-Design)
+- [ADR-004-Log-Transfer](Architecture-ADR-004-Log-Transfer.md)
 
 ## 💻 Tech Stack
 
