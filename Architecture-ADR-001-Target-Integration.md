@@ -1,6 +1,6 @@
 # ADR-001: 프로덕트 오너 웹사이트 연동 방식
 
-## 📋 기본 정보
+## 기본 정보
 
 - **상태**: 승인됨 (Accepted)
 - **작성자**: 이용우
@@ -9,7 +9,7 @@
 
 ---
 
-## 🎯 Context (배경)
+## Context (배경)
 
 - **서비스 핵심 기능**: 테스터가 프로덕트 오너의 웹서비스에 접속하여, 우리 서비스를 통해 제공하는 '테스트 시나리오(미션)'를 수행해야 함.
 - **요구사항**:
@@ -20,7 +20,7 @@
 
 ---
 
-## 🤔 고려한 옵션
+## 고려한 옵션
 
 ### Option 1: iFrame 임베딩 방식
 
@@ -50,7 +50,7 @@
 
 ---
 
-## ✅ Decision (결정)
+## Decision (결정)
 
 > **최종적으로 선택한 옵션과 그 이유**
 
@@ -63,7 +63,7 @@
 
 ---
 
-## 📊 Consequences (결과 및 영향)
+## Consequences (결과 및 영향)
 
 ### 긍정적 영향
 
@@ -84,7 +84,7 @@
 
 ---
 
-## 🔗 관련 문서
+## 관련 문서
 
 - [MDN] X-Frame-Options: https://developer.mozilla.org/ko/docs/Web/HTTP/Headers/X-Frame-Options
 - [MDN] Same-origin policy: https://developer.mozilla.org/ko/docs/Web/Security/Defenses/Same-origin_policy
@@ -93,7 +93,7 @@
 
 ---
 
-## 📝 변경 이력
+## 변경 이력
 
 | 날짜       | 작성자 | 변경 내용                                 |
 | :--------- | :----- | :---------------------------------------- |
