@@ -17,6 +17,7 @@
 - [ADR-002-SessionReplay](Architecture-ADR-002-SessionReplay)
 - [ADR-003-MVP-System-Design](Architecture-ADR-003-MVP-System-Design)
 - [ADR-004-Log-Transfer](Architecture-ADR-004-Log-Transfer.md)
+- [ADR-005-렌더링-전략](Architecture-ADR-005-렌더링-전략)
 
 ## 💻 Tech Stack
 
