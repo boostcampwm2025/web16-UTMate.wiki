@@ -87,17 +87,28 @@
 
 ### 회의록
 
-- [최근회의록](Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning)
-  - [Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning](Process-Meeting-2025-12-08-Team-Operation-Planning)
-  - [Process-Meeting-2025-12-09](Process-Meeting-2025-12-09)
-  - [Process-Meeting-2025-12-10-IDEA](Process-Meeting-2025-12-10-IDEA)
-  - [Process-Meeting-2025-12-10-IDEA-DEVELOP](Process-Meeting-2025-12-10-IDEA-DEVELOP)
-  - [Process-Meeting-2025-12-11-Planning-Sprint](Process-Meeting-2025-12-11-Planning-Sprint)
-  - [Process-Meeting-2025-12-11-Planning-Review](Process-Meeting-2025-12-11-Planning-Review)
-  - [Process-Meeting-2025-12-15-Tech-Stack-Decision](Process-Meeting-2025-12-15-Tech-Stack-Decision)
-  - [Process-Meeting-2025-12-15-MVP-Planning](Process-Meeting-2025-12-15-MVP-Planning)
-  - [Process-Meeting-2025-12-16-DB-Design-and-Task-Distribution](Process-Meeting-2025-12-16-DB-Design-and-Task-Distribution)
-  - [Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning](Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning)
+**최근 회의록:**
+
+- [12/17 데일리 스크럼](Process-Meeting-2025-12-17-Daily-Scrum)
+
+<details>
+<summary>이전 회의록 보기</summary>
+
+
+- [12/16 시니어 리뷰](Process-Meeting-2025-12-16-Senior-Review)
+- [12/16 API 설계 및 구현](Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning)
+
+- [12/16 DB 설계 및 작업 분배](Process-Meeting-2025-12-16-DB-Design-and-Task-Distribution)
+- [12/15 MVP 계획](Process-Meeting-2025-12-15-MVP-Planning)
+- [12/15 기술 스택 결정](Process-Meeting-2025-12-15-Tech-Stack-Decision)
+- [12/11 기획 리뷰](Process-Meeting-2025-12-11-Planning-Review)
+- [12/11 스프린트 계획](Process-Meeting-2025-12-11-Planning-Sprint)
+- [12/10 아이디어 발전](Process-Meeting-2025-12-10-IDEA-DEVELOP)
+- [12/10 아이디어 회의](Process-Meeting-2025-12-10-IDEA)
+- [12/09 회의](Process-Meeting-2025-12-09)
+- [12/08 팀 운영 계획](Process-Meeting-2025-12-08-Team-Operation-Planning)
+
+</details>
 
 ### 회고록
 
