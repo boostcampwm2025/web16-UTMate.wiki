@@ -94,10 +94,8 @@
 <details>
 <summary>이전 회의록 보기</summary>
 
-
 - [12/16 시니어 리뷰](Process-Meeting-2025-12-16-Senior-Review)
 - [12/16 API 설계 및 구현](Process-Meeting-2025-12-16-API-Design-and-Implementation-Planning)
-
 - [12/16 DB 설계 및 작업 분배](Process-Meeting-2025-12-16-DB-Design-and-Task-Distribution)
 - [12/15 MVP 계획](Process-Meeting-2025-12-15-MVP-Planning)
 - [12/15 기술 스택 결정](Process-Meeting-2025-12-15-Tech-Stack-Decision)
