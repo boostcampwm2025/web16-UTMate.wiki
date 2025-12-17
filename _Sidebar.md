@@ -28,6 +28,8 @@
 
 ## 📚 Learning
 
+- [Learning-SOP-CORS-credential-preFlight](Learning-SOP-CORS-credential-preFlight)
+
 ## 📋 Feature Details (Structure & Design)
 
 ## ⭐️ Devops
