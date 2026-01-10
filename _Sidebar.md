@@ -19,6 +19,7 @@
 - [ADR-004-Log-Transfer](Architecture-ADR-004-Log-Transfer)
 - [ADR-005-렌더링-전략과-폼-처리방식](Architecture-ADR-005-렌더링-전략과-폼-처리방식)
 - [ADR-006-쿠키발급-전략](Architecture-ADR-006-쿠키발급-전략)
+- [애널리틱스](./애널리틱스.md)
 
 ## 💻 Tech Stack
 
