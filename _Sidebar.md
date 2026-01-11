@@ -19,6 +19,10 @@
 - [Week 1 Sprint](Planning-Sprint-Week1)
 - [Week 2 Sprint](Week2)
 
+## 📢 발표자료
+
+- [3주차 발표자료](./발표자료/3주차발표자료.md)
+
 ## 🏗️ 기술
 
 - [Ifram vs. SDK](./기술/Iframe-vs.-SDK.md)
