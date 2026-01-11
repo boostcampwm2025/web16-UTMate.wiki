@@ -37,11 +37,9 @@
 
 - [회의록](./회의록/목록.md)
 
-### 회고록
+## 📝 회고록
 
-- [Week 1 회고](Process-Retrospectives-Week1)
-- [Week 2 회고](Process-Retrospectives-Week2)
-- [전체 회고 목록](Process-Retrospectives)
+- [회고록](./회고록/목록.md)
 
 ### 기타
 
