@@ -1,10 +1,17 @@
 ## 🏠 [홈](Home)
 
-## 📋 그라운드 룰
+- [프로젝트 소개](Home#프로젝트-소개)
+- [팀 소개](Home#팀원-소개)
+- [기술 스택](Home#기술스택)
+- [아키택쳐](Home#기술스택)
+- [인프라](Home#인프라)
+- [CI/CD](Home#배포-아키텍쳐)
+
+## 📋 그라운드 룰 / 컨벤션
 
 - [팀 정보](GroundRules-Team-Info)
 - [핵심 규칙](GroundRules-Core-Rules)
-- [기술 스택 개요](TechStack-Overview)
+- [컨벤션](컨벤션.md)
 
 ## 🎯 기획
 
