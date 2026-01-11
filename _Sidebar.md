@@ -48,11 +48,6 @@
 ### 기타
 
 - [시니어 피드백 사전 자료 정리](시니어-피드백-사전-자료-정리)
-
-## 📝 템플릿
-
-- [ADR Template](Architecture-ADR-Template)
-- [Learning Template](Learning-Template)
-- [Retrospective Template](Process-Retrospective-Template)
+  )
 
 ## 📖 [위키 가이드](Wiki-Guide)
