@@ -1,4 +1,4 @@
-# ADR-004: rrweb 세션 로그 전송 방식 결정 (WS vs HTTP Batching)
+# ADR-004: SDK 로그 전송 방식 결정 (WS vs HTTP Batching)
 
 ## 기본 정보
 
@@ -60,15 +60,18 @@
 ## Consequences (결과 및 영향)
 
 ### 긍정적 영향
+
 - 세션 이벤트 데이터의 저장소 및 네트워크 비용이 절감됨.
 - 로그 유실 위험이 거의 없어 **데이터의 신뢰성(Reliability)**이 높아짐.
 - 서버 구조가 단순해져 향후 **스케일 아웃(Scale-out)**이 매우 용이함.
 
 ### 부정적 영향 / 트레이드오프
+
 - 데이터는 x초 단위로 전송되므로, 실시간 모니터링 기능(예: 현재 사용자 화면 보기) 구현은 어려움.
 - 관리자 재생 페이지에서 데이터를 로딩할 때 S3에서 여러 개의 파일(Chunk)을 병렬로 다운로드하여 합치는(Concat) 로직이 프론트엔드에 추가되어야 함.
 
 ### 후속 조치
+
 - [ ] 클라이언트(rrweb 수집) 단에서 x초 주기 Gzip 압축 전송 로직 구현.
 - [ ] 클라이언트 이탈 시 `visibilitychange` 이벤트에 `navigator.sendBeacon` (또는 `fetch(keepalive)`) 연동.
 - [ ] NestJS 서버와 Nginx의 Keep-Alive Timeout을 전송 주기(10초)보다 긴 65초로 설정하여 연결 유지 최적화.
@@ -80,9 +83,3 @@
 
 - [Navigator.sendBeacon MDN Documentation](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/sendBeacon)
 - [NCP Object Storage](https://guide.ncloud-docs.com/docs/storage-storage-6-1)
-
-## 변경 이력
-
-| 날짜       | 작성자 | 변경 내용 |
-| ---------- | ------ | --------- |
-| 2025-12-11 | 이용우 | 최초 작성 |

@@ -21,13 +21,13 @@
 
 ## 🏗️ 기술
 
-- [ADR-001-Target-Integration](Architecture-ADR-001-Target-Integration)
-- [ADR-002-SessionReplay](Architecture-ADR-002-SessionReplay)
-- [ADR-003-MVP-System-Design](Architecture-ADR-003-MVP-System-Design)
-- [ADR-004-Log-Transfer](Architecture-ADR-004-Log-Transfer)
-- [ADR-005-렌더링-전략과-폼-처리방식](Architecture-ADR-005-렌더링-전략과-폼-처리방식)
-- [ADR-006-쿠키발급-전략](Architecture-ADR-006-쿠키발급-전략)
-- [애널리틱스](./애널리틱스.md)
+- [Ifram vs. SDK](./기술/Iframe-vs.-SDK.md)
+- [세션리플레이](./기술/세션리플레이.md)
+- [MVP 설계](./기술/MVP-설계.md)
+- [SDK 로그 전송](./기술/SDK로그전송.md)
+- [ADR-005-렌더링-전략과-폼-처리방식](./기술/렌더링전략과-폼처리전략.md)
+- [쿠키발급전략](./기술/쿠키발급전략.md)
+- [애널리틱스활용전략](./기술/애널리틱스활용전략.md)
 
 ## 📚 학습정리
 
