@@ -1,17 +1,18 @@
-## 🏠 [Home](Home)
+## 🏠 [홈](Home)
 
-## 📋 Ground Rules
+## 📋 그라운드 룰
 
 - [팀 정보](GroundRules-Team-Info)
 - [핵심 규칙](GroundRules-Core-Rules)
+- [기술 스택 개요](TechStack-Overview)
 
-## 🎯 Planning
+## 🎯 기획
 
 - [📄 프로젝트 기획서](프로젝트-기획서)
 - [Week 1 Sprint](Planning-Sprint-Week1)
 - [Week 2 Sprint](Week2)
 
-## 🏗️ Architecture
+## 🏗️ 기술
 
 - [ADR-001-Target-Integration](Architecture-ADR-001-Target-Integration)
 - [ADR-002-SessionReplay](Architecture-ADR-002-SessionReplay)
@@ -21,19 +22,9 @@
 - [ADR-006-쿠키발급-전략](Architecture-ADR-006-쿠키발급-전략)
 - [애널리틱스](./애널리틱스.md)
 
-## 💻 Tech Stack
-
-- [기술 스택 개요](TechStack-Overview)
-
-## 📚 Learning
+## 📚 학습정리
 
 - [Learning-SOP-CORS-credential-preFlight](Learning-SOP-CORS-credential-preFlight)
-
-## 📋 Feature Details (Structure & Design)
-
-## ⭐️ Devops
-
-## 🎨 Design
 
 ## 🔄 Process
 
@@ -75,10 +66,10 @@
 
 - [시니어 피드백 사전 자료 정리](시니어-피드백-사전-자료-정리)
 
-## 📝 Templates
+## 📝 템플릿
 
 - [ADR Template](Architecture-ADR-Template)
 - [Learning Template](Learning-Template)
 - [Retrospective Template](Process-Retrospective-Template)
 
-## 📖 [Wiki Guide](Wiki-Guide)
+## 📖 [위키 가이드](Wiki-Guide)
