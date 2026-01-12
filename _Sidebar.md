@@ -9,41 +9,41 @@
 
 ## 📋 규칙
 
-- [팀 목표](rules/goals)
-- [핵심 규칙](rules/core-rules.md)
-- [컨벤션](rules/convention.md)
+- [팀 목표](rules-goals)
+- [핵심 규칙](rules-core-rules)
+- [컨벤션](rules-convention)
 
 ## 🎯 기획
 
-- [프로젝트 기획서](plan/프로젝트-기획서.md)
+- [프로젝트 기획서](plan-프로젝트-기획서)
 - [Week 1 Sprint](Planning-Sprint-Week1)
 - [Week 2 Sprint](Week2)
 
 ## 📢 발표자료
 
-- [3주차 발표자료](demo/3주차발표자료)
+- [3주차 발표자료](demo-3주차발표자료)
 
 ## 🏗️ 기술
 
-- [테스트 페이지 연동 방식](tech/test)
-- [세션리플레이](tech/replay)
-- [MVP 설계](tech/mvp.md)
-- [SDK 로그 전송](tech/log)
-- [Nextjs 렌더링전략과 폼처리방식](tech/rendering.md)
-- [쿠키발급전략](tech/cookie.md)
-- [애널리틱스 활용전략](tech/analytics.md)
+- [테스트 페이지 연동 방식](tech-test)
+- [세션리플레이](tech-replay)
+- [MVP 설계](tech-mvp)
+- [SDK 로그 전송](tech-log)
+- [Nextjs 렌더링전략과 폼처리방식](tech-rendering)
+- [쿠키발급전략](tech-cookie)
+- [애널리틱스 활용전략](tech-analytics)
 
 ## 📚 학습정리
 
-- [로그 전송시 CORS 이슈](learn/SOP-CORS-credential-preFlight)
+- [로그 전송시 CORS 이슈](learn-SOP-CORS-credential-preFlight)
 
 ## 🔄 회의록
 
-- [회의록](meeting/목록)
+- [회의록](meeting-목록)
 
 ## 📝 회고록
 
-- [회고록](retrospect/목록)
+- [회고록](retrospect-목록)
 
 ### 기타
 
