@@ -37,6 +37,9 @@
 
 - [로그 전송시 CORS 이슈](learn-SOP-CORS-credential-preFlight)
 
+## 설계
+- [테스트 실행/결과](https://excalidraw.com/#json=Kf1McU-66btpr14fNLOnY,Az8bGnlgrxxn5art6jVPLg)
+
 ## 🔄 회의록
 
 - [회의록](meeting-목록)
