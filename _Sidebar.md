@@ -32,6 +32,7 @@
 - [Nextjs 렌더링전략과 폼처리방식](tech-rendering)
 - [쿠키발급전략](tech-cookie)
 - [애널리틱스 활용전략](tech-analytics)
+- [사용자 인증 전략](tech-auth)
 
 ## 📚 학습정리
 
