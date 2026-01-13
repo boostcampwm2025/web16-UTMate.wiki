@@ -1,67 +1,93 @@
 ---
 marp: true
-theme: uncover
-class: lead
-style: |
-  @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
-  section {
-    font-family: 'Pretendard', sans-serif;
-  }
-  /* 1단 제목(#)만 있는 슬라이드: 중앙 정렬 */
-  section.header-center h1 {
-    text-align: center;
-  }
-  section.header-center {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  /* 2단 제목(##)이 있는 일반 슬라이드: 좌측 상단 고정 */
-  section h2 {
-    position: absolute;
-    left: 70px;
-    top: 50px;
-    text-align: left;
-    font-size : 1.5rem
-  }
-
-  section h3 {
-    font-size : 1rem;
-    text-align: left;
-  }
-
-  section {
-    padding-top: 150px; 
-    justify-content: flex-start;
-  }
-  .tiled-content {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 120px;
-  }
-  .tile {
-    background: #f8fafc;
-    padding: 30px;
-    border-radius: 20px;
-    border: 1px solid #e2e8f0;
-    text-align: center;
-  }
-  .user {
-    font-size: 50px;
-    color: #2563eb;
-    margin-bottom: 20px;
-    display: block; /* 중앙 정렬을 위해 */
-  }
-
-  .tile h3 { font-size: 28px; color: #0f172a; margin: 10px 0; }
+paginate: true
 ---
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+:root {
+  font-family: Inter, Helvetica, Arial;
+}
+
+section {
+  background-color: #ffffff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: oklch(0.6437 0.1353 161.72) ;
+}
+
+a {
+  color: oklch(0.7437 0.1353 161.72)
+}
+
+code {
+  background-color: #ffffffad;
+}
+
+mark {
+  background-color: #eaa2ee;
+  padding: 0 2px 2px;
+}
+
+pre {
+  background-color: #ffffffad;
+}
+
+section::after {
+  font-size: 0.75em;
+  content: attr(data-marpit-pagination) " / " attr(data-marpit-pagination-total);
+}
+
+img[alt~="center"] {
+  display: block;
+  margin: 0 auto;
+}
+
+/* blue 클래스 */
+section.blue {
+  background-color: #ffffff;
+  background-image: linear-gradient(to bottom right, #cadaf7 5%, #87a7e4 95%);
+}
+
+section.blue>h1,
+section.blue>h2,
+section.blue>h3,
+section.blue>h4,
+section.blue>h5,
+section.blue>h6 {
+  color: #214484;
+}
+
+section.blue>a {
+  color: #303ca6;
+}
+
+section.blue::after,
+section.blue>footer,
+section.blue>header {
+  color: #303ca6;
+}
+
+/* tinytext 클래스 */
+section.tinytext>p,
+section.tinytext>ul,
+section.tinytext>blockquote {
+  font-size: 0.65em;
+}
+</style>
 
 # 세상에서 제일 쉬운 사용성 테스트가 온다.
 
 4주차
 프로젝트 : UTMate
-팀 : **노잼쿠키**
+팀 : 노잼쿠키
 [깃허브](https://github.com/boostcampwm2025/web16-UTMate) / [서비스](https://utmate.me/)
 
 ---
@@ -130,7 +156,7 @@ style: |
 
 ---
 
-## MVP 작업
+## MVP 작업 내용 설명
 
 > 우리 서비스에서 가장 핵심인 로그 수집/분석을 검증
 
@@ -140,22 +166,23 @@ style: |
 
 ---
 
-### 세션 리플레이 - [RRWEB](https://www.rrweb.io/)
+### 세션 리플레이 도입
 
-- 화면녹화 영상 대비 용량 절감 효과 (약 <90%)
-- 단순히 화면 녹화하는 방식이 아닌 사용자에 스냅샷과 상호작용을 객체로 저장하여 이를 다시 재생하는 기술
-- 단순히 로그 분석뿐만 아니라 사용자에 움직임을 동영상 형태로 제공하여 직관적인 분석이 가능
-  우아한 형제들 도입 사례 :[우아한 테크 블로그](https://techblog.woowahan.com/23457/)
+- 기존 전략은 로그수집 + 영상 녹화 방식 -> 개발 어려움, 영상 용량 큼
+- 영상녹화 대신 세션 리플레이 기술 도입 -> 화면녹화 영상 대비 용량 절감 효과 (약 90% 감소)
+- [rrweb](https://www.rrweb.io/)
+- 화면 녹화하는 방식이 아니라 DOM 스냅샷과, 사용자 상호작용, DOM 변화를 객체로 저장하여 이를 다시 재생하는 기술
+- [우아한 형제들 도입 사례](https://techblog.woowahan.com/23457/)
 
 ---
 
-### SDK 작업
+### SDK 로직 검증
 
-- rrweb event를 서버로 전송
-- 이벤트 큐 : 5초마다 전송
-- fetchAPI의 keepalive 플래그를 통해 페이지 이탈 시 데이터 유실 없이 안정적인 로그 전송
-- Http의 keep-alive timeout을 전송 주기보다 길게 설정하여, TCP 핸드셰이크 발생 억제 및 네트워크 비용 최적화
+- SDK 프로토타비 개발 및 테스트 사이트에 해당 SDK 삽입
+- rrweb event를 서버로 전송 (이벤트 큐, 5초마다 전송)
 - jsonl 포맷 파일 형태로 저장
+- `fetch API`의 `keepalive` 플래그를 사용 : 페이지 이탈 시 데이터 유실 없이 안정적인 로그 전송
+- Http의 keep-alive timeout을 전송 주기보다 길게 설정하여, TCP 핸드셰이크 발생 억제 및 네트워크 비용 최적화
 
 ---
 
@@ -175,19 +202,22 @@ style: |
 
 ---
 
-## 작업 방식 개선(이전)
+## 작업 방식 개선 (이전)
 
-- 개선전
-- 와이어프레임 부재 : 피그마 없음, 이 페이지 디자인은 어떻게 할까요? (레퍼런스를 주며) 이런 느낌으로 해주세요~~
-- API 명세 부재 : API는 어떻게 할까요? 일단 구현하면 거기에 맞출게요~~
+**개선전**
+
+- **구체적인 페이지 디자인 부재** : MVP단계에서 그린 와이어프레임만 있었음. 디자인이 머리속에만 존재. 협업 어려움.
+  > 이 페이지 디자인은 어떻게 할까요? (레퍼런스를 주며) 이런 느낌으로 해주세요~~
+- **API 명세서 부재** : 협업 어려움.
+  > API는 어떻게 할까요? 일단 구현하면 거기에 맞출게요~~ (연동시 에러 축제)
 
 ---
 
-## 작업 방식 개선(이전)
+## 작업 방식 개선 (이전)
 
-- 개선후
+-**개선후**
 
-- 월요일에 어떤 화면에서 어떤 버튼을 누르면 어떤 요청이 나가는지 정리
+- 월요일에 어떤 화면에서 어떤 버튼을 누르면 어떤 요청이 나가는지 정리(시니어 피드백 반영)
 - [엑스칼리드로우 링크]
 - 같은 이해 정도 증가
 
