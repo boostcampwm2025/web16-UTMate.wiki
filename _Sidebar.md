@@ -38,6 +38,7 @@
 ## 📚 학습정리
 
 - [로그 전송시 CORS 이슈](learn-SOP-CORS-credential-preFlight)
+- [zustand 사용법](Zustand-state-management.md)
 
 ## 설계
 
