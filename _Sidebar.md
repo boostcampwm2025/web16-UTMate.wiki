@@ -33,12 +33,14 @@
 - [쿠키발급전략](tech-cookie)
 - [애널리틱스 활용전략](tech-analytics)
 - [사용자 인증 전략](tech-auth)
+- [토큰 재갱신](tech-토큰재갱신)
 
 ## 📚 학습정리
 
 - [로그 전송시 CORS 이슈](learn-SOP-CORS-credential-preFlight)
 
 ## 설계
+
 - [테스트 실행/결과](https://excalidraw.com/#json=Kf1McU-66btpr14fNLOnY,Az8bGnlgrxxn5art6jVPLg)
 
 ## 🔄 회의록
