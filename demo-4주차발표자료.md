@@ -218,7 +218,7 @@ section.tinytext>blockquote {
 -**개선후**
 
 - 월요일에 어떤 화면에서 어떤 버튼을 누르면 어떤 요청이 나가는지 정리(시니어 피드백 반영)
-- [엑스칼리드로우 링크]
+- [엑스칼리드로우](https://excalidraw.com/#json=Br56meqwfmhhFtPWi7Dnl,Tu1E4W5bMMhY_Qyt5sn-Rg)
 - 같은 이해 정도 증가
 
 ---
