@@ -170,7 +170,7 @@ section.tinytext>blockquote {
 
 ## 아키텍쳐
 
-<img src='./images-아키텍쳐.png' width="60%" >
+<img src='./images-arch.png' width="60%" >
 
 ---
 
