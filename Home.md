@@ -45,7 +45,7 @@
 
 ### 배포 아키텍쳐
 
-![인프라](./images-아키텍쳐.png)
+![인프라](./images-arch.png)
 
 ### CI/CD
 
