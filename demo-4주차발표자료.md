@@ -162,17 +162,17 @@ section.tinytext>blockquote {
 
 ---
 
-## 아키텍쳐
-
-<img src='./image-cicd.png' width="60%" >
-
----
-
-## 아키텍쳐
+## 서비스 아키텍쳐
 
 <img src='./images-arch.png' width="60%" >
 
 ---
+
+---
+
+## 배포 아키텍쳐
+
+<img src='./image-cicd.png' width="60%" >
 
 ## MVP 작업 내용 설명
 
