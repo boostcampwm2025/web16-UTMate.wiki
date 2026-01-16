@@ -228,11 +228,11 @@ section.tinytext>blockquote {
 
 ---
 
-## 2. S3 (NCP Object Storage) 연동
+## 2. 스토리지 서비스 (NCP Object Storage) 연동
 
-### 녹화 데이터 저장 파이프라인
+**녹화 데이터 저장 파이프라인**
 
-- 세션 리플레이 로그를 gzip 압축하여 S3에 저장
+- 세션 리플레이 로그를 gzip 압축하여 스토리지에 저장
 - Pre-signed URL로 안전한 파일 접근
 - 에러 발생 시 업로드 파일 삭제로 롤백 처리
 
