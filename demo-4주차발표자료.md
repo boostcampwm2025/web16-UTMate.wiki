@@ -200,7 +200,7 @@ section.tinytext>blockquote {
 - rrweb event를 서버로 전송 (이벤트 큐, 5초마다 전송)
 - jsonl 포맷 파일 형태로 저장
 - `fetch API`의 `keepalive` 플래그를 사용 : 페이지 이탈 시 데이터 유실 없이 안정적인 로그 전송
-- Http의 keep-alive timeout을 전송 주기보다 길게 설정하여, TCP 핸드셰이크 발생 억제 및 네트워크 비용 최적화
+- HTTP의 keep-alive timeout을 전송 주기보다 길게 설정하여, TCP 핸드셰이크 발생 억제 및 네트워크 비용 최적화 (예정)
 
 ---
 
