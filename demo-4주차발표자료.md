@@ -429,10 +429,6 @@ section.tinytext>blockquote {
 
 ---
 
-## 퍼블릭 아이디/ 아이디 분리 전략
-
----
-
 # 이후 개발 계획
 
 ---
