@@ -45,11 +45,11 @@
 
 ### 배포 아키텍쳐
 
-![인프라](./images/infra.png)
+![인프라](./images-arch.png)
 
 ### CI/CD
 
-![배포](./images/cicd.png)
+![배포](./image-cicd.png)
 
 ### 🕒 프로젝트 일정
 
