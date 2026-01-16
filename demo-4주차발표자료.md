@@ -175,7 +175,9 @@ section.tinytext>blockquote {
 
 ## 배포 아키텍쳐
 
-<img src='./image-cicd.png' width="60%" >
+## <img src='./image-cicd.png' width="60%" >
+
+---
 
 ## MVP 작업 내용 설명
 
