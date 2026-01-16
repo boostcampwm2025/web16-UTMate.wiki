@@ -133,11 +133,11 @@ section.tinytext>blockquote {
 
 # 핵심 가치
 
-## 사용성 테스트 통합 솔루션
+**사용성 테스트 통합 솔루션**
 
 - 사용성 테스트 생성, 관리, 결과 분석을 한 서비스에 진행할 수 있음
 
-## 유저 매칭
+**유저 매칭**
 
 - 공개 테스트로 생성시 연령, 관심사 등에 맞는 테스터를 자동으로 매칭
 - 테스트 참여자에게는 리워드를 제공하여 참가 동인을 부여
@@ -156,6 +156,7 @@ section.tinytext>blockquote {
 - SDK
   - 테스트 대상 사이트에 추가
   - 서버로 로그 전송
+  - [링크](https://utmate.me/sdk/utmate-sdk.iife.js)
 - Server
   - 클라이언트 API 서버
   - 로그 수신 및 저장(분석)
@@ -241,11 +242,13 @@ section.tinytext>blockquote {
 
 - 서비스에 사용할 에셋을 이미지 생성 AI로 생성
 - 더 진짜 같은 서비스
+- [로그인 페이지](https://utmate.me/login) 서비스 소개에 활용, 추후 더 활용 예정
 
 ### UI 개선
 
-- 페이지 스크린샷 제공후 UI 개선점 물어보기
+- 페이지 스크린샷 제공후 AI에게 UI 개선점 물어보기
 - 테스트 생성 페이지 UI 개선
+- [개선 전후 이미지 링크](https://github.com/boostcampwm2025/web16-UTMate/pull/60#issuecomment-3757738261)
 - 기업 활용 사례 : [토스 휴리봇](https://toss.tech/article/research-platform-ai)
 
 ---
@@ -292,7 +295,7 @@ section.tinytext>blockquote {
 
 - 미션 진행 상황 확인
 - 모바일 환경 고려한 세로 레이아웃
-- 이탈 시 이어하기 기능
+- 이탈 시 이어하기 기능(Zustand persist, onRehydrateStorage )
 
 **트러블 메이커**
 
@@ -324,7 +327,7 @@ section.tinytext>blockquote {
 - 기본 데이터 수집 : 페이지뷰, 활성사용자, 유입경로 등 데이터 수집
 - 웹 바이탈 지표 수집
   - LCP, CLS 등 지표 수집
-  - 1회성 측정이 아닌 프로덕션 환경에서 누적 데이터 수집
+  - 일회성 측정이 아닌 프로덕션 환경에서 실제 데이터 누적 수집
   - 성능 개선 리팩토토링 이후 성과 측정 지표로 활용 가능
   - [Next.js 가이드](https://nextjs.org/docs/app/guides/analytics#web-vitals)
 - 이벤트 기반 전환율 측정(예정)
