@@ -275,8 +275,7 @@ section.tinytext>blockquote {
 - UT : "우리 UT 생성 기능이 사용하기 편한가요?"
 - 서비스 소개 : "우리 서비스를 사용하면 UT 결과를 이렇게 볼 수 있어요."
 
-
-[UT 링크]
+[UTMate 사용성 테스트 참가하기](https://utmate.me/participate/G_6JMtjNiU0)
 
 ---
 
@@ -311,5 +310,5 @@ section.tinytext>blockquote {
 
 ## 앞으로...
 
-1) 테스트 기능 고도화
+1) 테스트 결과 제공 기능 고도화
 2) 테스터 매칭 기능 도입
