@@ -153,7 +153,7 @@ section.tinytext>blockquote {
   - 테스트 참여자 : 테스트 참여
 - SDK
   - 테스트 대상 사이트에 추가
-  - 서버로 로그 전송
+  - 서버로 rrweb 로그 전송
   - [링크](https://utmate.me/sdk/utmate-sdk.iife.js)
 - Server
   - 클라이언트 API 서버
@@ -195,11 +195,9 @@ section.tinytext>blockquote {
 
 ## 로그 분석
 
-> 이상 현상을 감지하여 사용자에게 제공
-
-- 미션종료 후 rrweb 파일을 스토리지 서비스에 업로드하기 전 분석모듈이 로그를 분석
-- Idle Time(장기간 반응 없음), Rage Clicks(짧은 시간에 과도한 클릭) 등 분석
-- JSON 형식으로 DB 저장 ( 반정규화 )
+- 로그 파일을 스토리지 서비스에 업로드하기 전 분석모듈이 분석
+- Idle Time(장기간 반응 없음), Rage Clicks(짧은 시간에 과도한 클릭) 등 이상현상 감지 및 통계
+- JSON 형식으로 DB 저장
 - 이벤트 타임스탬프 제공하여 클라이언트에서 해당시점 리플레이 가능
 
 ---
@@ -210,6 +208,13 @@ section.tinytext>blockquote {
 - 공통 `fetch` 유틸 함수 `clientFetcher` 구현
 - 여러번 401 에러가 나도 한번만 액세스 토큰 재갱신(`/auth/reissue`) 요청
 - 액세스 토큰 재갱신 성공시 큐에 담긴 요청 재시도
+
+---
+
+## 자잘한 개선사항
+
+- 미션 세션 기능 도입
+- 프라이버시 개선 : 로그 수집 시 모든 인풋 마스킹 (데모 피드백 반영)
 
 ---
 
@@ -244,7 +249,7 @@ section.tinytext>blockquote {
   1. CORS 설정 (해결!)
     - 콘솔(웹)으로 설정할 수 없고, http 요청을 보내야해서 매우 불편
   2. 프록시
-    - API 서버로 프록시하여 CORS 우회, API 서버 부하 
+    - API 서버로 프록시하여 CORS 우회, API 서버 부하
 ---
 # 데모
 
