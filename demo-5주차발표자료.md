@@ -236,14 +236,22 @@ section.tinytext>blockquote {
 # PNA
 
 ### 문제 원인
-- 창이 닫히면서 발생하는 요청이여서 디버깅이 어려움.
+- 창이 닫히면서 발생하는 요청이여서 개발자 도구로 디버깅이 어려움.
 - chrome://net-export을 통해 네트워크 요청을 분석.
-- https 환경에서 local 환경으로의 요청을 브라우저가 차단하는 보안 PNA 정책.
+- https 환경에서 local 환경으로의 요청을 브라우저가 차단하는 보안 [PNA](https://wicg.github.io/private-network-access/) 정책.
 - 윈도우 활성화 상태의 요청은 경고만 하나, 비활성화 상태에서의 요청이 차단됨
 
 ### 해결방법
 - 개발 환경(localhost)에서만 발생하는 문제로 판단
 - 배포 환경에서는(https) 문제없음을 확인
+
+---
+
+# PNA
+
+<center>
+  <img src='./image-pna.jpeg' height=500/>
+</center>
 
 ---
 
