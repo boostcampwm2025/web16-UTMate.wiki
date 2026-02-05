@@ -1,35 +1,35 @@
-# 🧭 UTMate 위키 홈
+![HERO](https://github.com/boostcampwm2025/web16-UTMate/wiki/images/hero.png)
 
-## 프로젝트 소개
+## 개요
 
-**우리가 해결하고자 하는 문제**
+> 
 
-> 다들 사용성 평가가 서비스를 개선하는데 도움이 된다는걸 알고 있지만, 비싸고 사용하기 어려워 사용하지 않는다.
+## 고민과 해결 과정
 
-**우리의 솔루션**
+### TBU
 
-쉽고 저렴한 사용성 평가 솔루션
-
-### 기술스택
+## 기술스택
 
 | 구분 | 기술 스택 |
 | --- | --- |
 | 프론트엔드 | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
 | 백엔드 | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![TypeORM](https://img.shields.io/badge/TypeORM-262626?style=flat-square&logo=typeorm&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-FF4F00?style=flat-square&logo=smartthings&logoColor=white) |
 | 인프라 | ![Naver Cloud Platform](https://img.shields.io/badge/NCP-03C75A?style=flat-square&logo=naver&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) |
-| 도구 | ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white) |
+| 도구 | ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | 로그수집 | ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) |
 
-## 아키텍쳐
-
-![삼위일체](./images/trinity.png)
 
 ## 인프라
 <center>
 
-![인프라](./images/infra.png)
+![인프라](https://github.com/boostcampwm2025/web16-UTMate/wiki/images/infra.png)
 
 </center>
+
+## ERD
+
+![ERD](https://github.com/boostcampwm2025/web16-UTMate/wiki/images/erd.png)
+
 
 ## 팀원 소개
 
@@ -39,7 +39,7 @@
 
 |                                김재민                                |                            이용우                             |                              채문성                               |
 | :------------------------------------------------------------------: | :-----------------------------------------------------------: | :---------------------------------------------------------------: |
-| <img width="204" alt="프로필 이미지" src="./images/polar-bear.webp"> | <img width="204" alt="프로필 이미지" src="./images/owl.webp"> | <img width="204" alt="프로필 이미지" src="./images/penguin.webp"> |
+| <img width="204" alt="프로필 이미지" src="https://github.com/boostcampwm2025/web16-UTMate/wiki/images/polar-bear.webp"> | <img width="204" alt="프로필 이미지" src="https://github.com/boostcampwm2025/web16-UTMate/wiki/images/owl.webp"> | <img width="204" alt="프로필 이미지" src="https://github.com/boostcampwm2025/web16-UTMate/wiki/images/penguin.webp"> |
 |                                 J064                                 |                             J201                              |                               J267                                |
 |               [@jammin94](https://github.com/jammin94)               |        [@RyuRain0309](https://github.com/RyuRain0309)         |           [@chaesunbak](https://github.com/chaesunbak)            |
 
