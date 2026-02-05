@@ -2,60 +2,87 @@
 marp: true
 theme: uncover
 class: lead
-style: |
-  @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
-  section {
-    font-family: 'Pretendard', sans-serif;
-  }
-  /* 1단 제목(#)만 있는 슬라이드: 중앙 정렬 */
-  section.header-center h1 {
-    text-align: center;
-  }
-  section.header-center {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  /* 2단 제목(##)이 있는 일반 슬라이드: 좌측 상단 고정 */
-  section h2 {
-    position: absolute;
-    left: 70px;
-    top: 50px;
-    text-align: left;
-    font-size : 1.5rem
-  }
-
-  section h3 {
-    font-size : 1rem;
-    text-align: left;
-  }
-
-  section {
-    padding-top: 150px; 
-    justify-content: flex-start;
-  }
-  .tiled-content {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 120px;
-  }
-  .tile {
-    background: #f8fafc;
-    padding: 30px;
-    border-radius: 20px;
-    border: 1px solid #e2e8f0;
-    text-align: center;
-  }
-  .user {
-    font-size: 50px;
-    color: #2563eb;
-    margin-bottom: 20px;
-    display: block; /* 중앙 정렬을 위해 */
-  }
-
-  .tile h3 { font-size: 28px; color: #0f172a; margin: 10px 0; }
 ---
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+:root {
+  font-family: Inter, Helvetica, Arial;
+}
+
+section {
+  background-color: #ffffff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: oklch(0.6437 0.1353 161.72) ;
+}
+
+a {
+  color: oklch(0.7437 0.1353 161.72)
+}
+
+code {
+  background-color: #ffffffad;
+}
+
+mark {
+  background-color: #eaa2ee;
+  padding: 0 2px 2px;
+}
+
+pre {
+  background-color: #ffffffad;
+}
+
+section::after {
+  font-size: 0.75em;
+  content: attr(data-marpit-pagination) " / " attr(data-marpit-pagination-total);
+}
+
+img[alt~="center"] {
+  display: block;
+  margin: 0 auto;
+}
+
+/* blue 클래스 */
+section.blue {
+  background-color: #ffffff;
+  background-image: linear-gradient(to bottom right, #cadaf7 5%, #87a7e4 95%);
+}
+
+section.blue>h1,
+section.blue>h2,
+section.blue>h3,
+section.blue>h4,
+section.blue>h5,
+section.blue>h6 {
+  color: #214484;
+}
+
+section.blue>a {
+  color: #303ca6;
+}
+
+section.blue::after,
+section.blue>footer,
+section.blue>header {
+  color: #303ca6;
+}
+
+/* tinytext 클래스 */
+section.tinytext>p,
+section.tinytext>ul,
+section.tinytext>blockquote {
+  font-size: 0.65em;
+}
+</style>
 
 # 세상에서 제일 쉬운 사용성 테스트가 온다.
 
